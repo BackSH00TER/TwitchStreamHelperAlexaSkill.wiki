@@ -2,6 +2,8 @@ In order to use this app you need to link your twitch account, this gives the Al
 
 Linking your account only gives the skill an access token that is used to get information about your viewer, follower, and subscriber counts. In the future there will be additional features added that allow you to change your stream title and game through the skill. 
 
+If you wish to disable this skill and unlink you Twitch account, first click Disable Skill. In addition, you can go to your Twitch account settings and under the connections tab disable the skill from there to completely remove it.
+
 This skill is unofficial, and not in any way endorsed by twitch.
 
 **This skill will not store any identifiable data about you or your Twitch account.**
